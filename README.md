@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/devanshisingh04/leetcode_question/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/devanshisingh04/leetcode_question/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/devanshisingh04/leetcode_question/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/devanshisingh04/leetcode_question/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/devanshisingh04/leetcode_question/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/devanshisingh04/leetcode_question/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/devanshisingh04/leetcode_question/tree/master/0349-intersection-of-two-arrays) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/devanshisingh04/leetcode_question/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/devanshisingh04/leetcode_question/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/devanshisingh04/leetcode_question/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/devanshisingh04/leetcode_question/tree/master/0349-intersection-of-two-arrays) |
 | [0506-relative-ranks](https://github.com/devanshisingh04/leetcode_question/tree/master/0506-relative-ranks) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/devanshisingh04/leetcode_question/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/devanshisingh04/leetcode_question/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/devanshisingh04/leetcode_question/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/devanshisingh04/leetcode_question/tree/master/0383-ransom-note) |
@@ -177,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/devanshisingh04/leetcode_question/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/devanshisingh04/leetcode_question/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/devanshisingh04/leetcode_question/tree/master/0387-first-unique-character-in-a-string) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/devanshisingh04/leetcode_question/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -220,4 +224,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/devanshisingh04/leetcode_question/tree/master/0678-valid-parenthesis-string) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/devanshisingh04/leetcode_question/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/devanshisingh04/leetcode_question/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
