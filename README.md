@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1678-goal-parser-interpretation](https://github.com/devanshisingh04/leetcode_question/tree/master/1678-goal-parser-interpretation) |
 | [1816-truncate-sentence](https://github.com/devanshisingh04/leetcode_question/tree/master/1816-truncate-sentence) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/devanshisingh04/leetcode_question/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/devanshisingh04/leetcode_question/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/devanshisingh04/leetcode_question/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/devanshisingh04/leetcode_question/tree/master/2531-make-number-of-distinct-characters-equal) |
 | [3894-traffic-signal-color](https://github.com/devanshisingh04/leetcode_question/tree/master/3894-traffic-signal-color) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/devanshisingh04/leetcode_question/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/devanshisingh04/leetcode_question/tree/master/1732-find-the-highest-altitude) |
 | [1816-truncate-sentence](https://github.com/devanshisingh04/leetcode_question/tree/master/1816-truncate-sentence) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/devanshisingh04/leetcode_question/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/devanshisingh04/leetcode_question/tree/master/1991-find-the-middle-index-in-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/devanshisingh04/leetcode_question/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/devanshisingh04/leetcode_question/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/devanshisingh04/leetcode_question/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/devanshisingh04/leetcode_question/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/devanshisingh04/leetcode_question/tree/master/0680-valid-palindrome-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/devanshisingh04/leetcode_question/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/devanshisingh04/leetcode_question/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Design
 |  |
