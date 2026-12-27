@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/devanshisingh04/leetcode_question/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/devanshisingh04/leetcode_question/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/devanshisingh04/leetcode_question/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/devanshisingh04/leetcode_question/tree/master/0394-decode-string) |
 | [0412-fizz-buzz](https://github.com/devanshisingh04/leetcode_question/tree/master/0412-fizz-buzz) |
 | [0516-longest-palindromic-subsequence](https://github.com/devanshisingh04/leetcode_question/tree/master/0516-longest-palindromic-subsequence) |
 | [0647-palindromic-substrings](https://github.com/devanshisingh04/leetcode_question/tree/master/0647-palindromic-substrings) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/devanshisingh04/leetcode_question/tree/master/0050-powx-n) |
+| [0394-decode-string](https://github.com/devanshisingh04/leetcode_question/tree/master/0394-decode-string) |
 ## Sorting
 |  |
 | ------- |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/devanshisingh04/leetcode_question/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/devanshisingh04/leetcode_question/tree/master/0678-valid-parenthesis-string) |
 ## Bracket Sequences
 |  |
