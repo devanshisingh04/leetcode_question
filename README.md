@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2413-smallest-even-multiple](https://github.com/devanshisingh04/leetcode_question/tree/master/2413-smallest-even-multiple) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/devanshisingh04/leetcode_question/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/devanshisingh04/leetcode_question/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3894-traffic-signal-color](https://github.com/devanshisingh04/leetcode_question/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -39,11 +40,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/devanshisingh04/leetcode_question/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/devanshisingh04/leetcode_question/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/devanshisingh04/leetcode_question/tree/master/2531-make-number-of-distinct-characters-equal) |
+| [3894-traffic-signal-color](https://github.com/devanshisingh04/leetcode_question/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/devanshisingh04/leetcode_question/tree/master/0412-fizz-buzz) |
 | [3842-toggle-light-bulbs](https://github.com/devanshisingh04/leetcode_question/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/devanshisingh04/leetcode_question/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
