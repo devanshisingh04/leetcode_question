@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/devanshisingh04/leetcode_question/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/devanshisingh04/leetcode_question/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/devanshisingh04/leetcode_question/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/devanshisingh04/leetcode_question/tree/master/0200-number-of-islands) |
 | [0283-move-zeroes](https://github.com/devanshisingh04/leetcode_question/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/devanshisingh04/leetcode_question/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/devanshisingh04/leetcode_question/tree/master/0349-intersection-of-two-arrays) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/devanshisingh04/leetcode_question/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/devanshisingh04/leetcode_question/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/devanshisingh04/leetcode_question/tree/master/0200-number-of-islands) |
 | [1672-richest-customer-wealth](https://github.com/devanshisingh04/leetcode_question/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
@@ -250,16 +252,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/devanshisingh04/leetcode_question/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/devanshisingh04/leetcode_question/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/devanshisingh04/leetcode_question/tree/master/0841-keys-and-rooms) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/devanshisingh04/leetcode_question/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/devanshisingh04/leetcode_question/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/devanshisingh04/leetcode_question/tree/master/0841-keys-and-rooms) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/devanshisingh04/leetcode_question/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/devanshisingh04/leetcode_question/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
