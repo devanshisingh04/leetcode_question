@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/devanshisingh04/leetcode_question/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/devanshisingh04/leetcode_question/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/devanshisingh04/leetcode_question/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0994-rotting-oranges](https://github.com/devanshisingh04/leetcode_question/tree/master/0994-rotting-oranges) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/devanshisingh04/leetcode_question/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/devanshisingh04/leetcode_question/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/devanshisingh04/leetcode_question/tree/master/1480-running-sum-of-1d-array) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/devanshisingh04/leetcode_question/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/devanshisingh04/leetcode_question/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/devanshisingh04/leetcode_question/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/devanshisingh04/leetcode_question/tree/master/0994-rotting-oranges) |
 | [1672-richest-customer-wealth](https://github.com/devanshisingh04/leetcode_question/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/devanshisingh04/leetcode_question/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/devanshisingh04/leetcode_question/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/devanshisingh04/leetcode_question/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/devanshisingh04/leetcode_question/tree/master/0994-rotting-oranges) |
 ## Union-Find
 |  |
 | ------- |
