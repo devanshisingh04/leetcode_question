@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/devanshisingh04/leetcode_question/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/devanshisingh04/leetcode_question/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0994-rotting-oranges](https://github.com/devanshisingh04/leetcode_question/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/devanshisingh04/leetcode_question/tree/master/1020-number-of-enclaves) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/devanshisingh04/leetcode_question/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/devanshisingh04/leetcode_question/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/devanshisingh04/leetcode_question/tree/master/1480-running-sum-of-1d-array) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/devanshisingh04/leetcode_question/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/devanshisingh04/leetcode_question/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/devanshisingh04/leetcode_question/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/devanshisingh04/leetcode_question/tree/master/1020-number-of-enclaves) |
 | [1672-richest-customer-wealth](https://github.com/devanshisingh04/leetcode_question/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/devanshisingh04/leetcode_question/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/devanshisingh04/leetcode_question/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/devanshisingh04/leetcode_question/tree/master/0841-keys-and-rooms) |
+| [1020-number-of-enclaves](https://github.com/devanshisingh04/leetcode_question/tree/master/1020-number-of-enclaves) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -266,11 +269,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/devanshisingh04/leetcode_question/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/devanshisingh04/leetcode_question/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/devanshisingh04/leetcode_question/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/devanshisingh04/leetcode_question/tree/master/1020-number-of-enclaves) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/devanshisingh04/leetcode_question/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/devanshisingh04/leetcode_question/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/devanshisingh04/leetcode_question/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
