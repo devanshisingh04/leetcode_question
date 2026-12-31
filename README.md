@@ -287,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/devanshisingh04/leetcode_question/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/devanshisingh04/leetcode_question/tree/master/0841-keys-and-rooms) |
+| [1791-find-center-of-star-graph](https://github.com/devanshisingh04/leetcode_question/tree/master/1791-find-center-of-star-graph) |
 ## Trie
 |  |
 | ------- |
