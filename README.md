@@ -270,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/devanshisingh04/leetcode_question/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/devanshisingh04/leetcode_question/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/devanshisingh04/leetcode_question/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/devanshisingh04/leetcode_question/tree/master/0841-keys-and-rooms) |
 | [1020-number-of-enclaves](https://github.com/devanshisingh04/leetcode_question/tree/master/1020-number-of-enclaves) |
 ## Breadth-First Search
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/devanshisingh04/leetcode_question/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/devanshisingh04/leetcode_question/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/devanshisingh04/leetcode_question/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/devanshisingh04/leetcode_question/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/devanshisingh04/leetcode_question/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/devanshisingh04/leetcode_question/tree/master/1020-number-of-enclaves) |
@@ -285,11 +287,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/devanshisingh04/leetcode_question/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/devanshisingh04/leetcode_question/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/devanshisingh04/leetcode_question/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/devanshisingh04/leetcode_question/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/devanshisingh04/leetcode_question/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/devanshisingh04/leetcode_question/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/devanshisingh04/leetcode_question/tree/master/0841-keys-and-rooms) |
 | [1791-find-center-of-star-graph](https://github.com/devanshisingh04/leetcode_question/tree/master/1791-find-center-of-star-graph) |
 ## Trie
@@ -300,4 +304,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/devanshisingh04/leetcode_question/tree/master/0278-first-bad-version) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/devanshisingh04/leetcode_question/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/devanshisingh04/leetcode_question/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
